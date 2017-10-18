@@ -10,3 +10,4 @@ new MediaSearch()
 This call returns a list of items of all types available in the iTunes store that have any attribute (title, genre, author etc.) that match your search term.
 
 #### Searching a specific attribute
+To specify the attribute you want to compare your search term with for example getting items of a genre, just specify the attribute using [inAttribute](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MediaSearch.html#inAttribute-com.tobiadeyinka.itunessearch.media.enums.MediaAttribute-)
