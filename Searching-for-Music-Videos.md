@@ -1,1 +1,1 @@
-This page explains how you can search the iTunes store for Music Videos using [MusicVideoSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MusicVideoSearch.html)
+This page explains how you can search the iTunes store for Music Videos using _[MusicVideoSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MusicVideoSearch.html)_
