@@ -1,1 +1,1 @@
-This page explains how you can search the iTunes store for Music using [MusicSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MusicSearch.html)
+This page explains how you can search the iTunes store for Music using _[MusicSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MusicSearch.html)_
