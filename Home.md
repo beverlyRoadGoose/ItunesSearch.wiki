@@ -1,1 +1,1 @@
-Welcome to the ItunesSearch wiki.
+Welcome to the ItunesSearch wiki. The various ways you can search the iTunes store with the library are detailed here.
