@@ -1,1 +1,1 @@
-This page explains how you can search the iTunes store for Audio Books using [AudioBookSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/AudioBookSearch.html).
+This page explains how you can search the iTunes store for Audio Books using _[AudioBookSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/AudioBookSearch.html)_.
