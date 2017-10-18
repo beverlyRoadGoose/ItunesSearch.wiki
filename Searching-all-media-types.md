@@ -1,4 +1,4 @@
-This page explains how you can search the iTunes store for all media types in one call using [MediaSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MediaSearch.html).
+This page explains how you can search the iTunes store for all media types in one call using _[MediaSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MediaSearch.html)_.
 
 #### Basic search example
 Here's how to search for a term in all media types and in every attribute of the items:
