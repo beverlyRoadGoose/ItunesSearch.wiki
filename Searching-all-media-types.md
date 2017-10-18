@@ -17,3 +17,4 @@ new MediaSearch()
     .inAttribute(MediaAttribute.GENRE)
     .execute();
 ```
+You can view a list of all the attributes [here](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/media/enums/MediaAttribute.html) and more details can be found on the [iTunes API documentation](https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/#searching)
