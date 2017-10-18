@@ -7,3 +7,4 @@ new MediaSearch()
     .with("something")
     .execute();
 ```
+This call returns a list of items of all types available in the iTunes store that have any attribute (title, genre, author etc.) that match your search term.
