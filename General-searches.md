@@ -1,0 +1,1 @@
+This page explains how you can search the iTunes store for all media types at once.
