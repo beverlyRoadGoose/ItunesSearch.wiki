@@ -1,1 +1,1 @@
-This page explains how you can search the iTunes store for Podcasts using [PodcastSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/PodcastSearch.html).
+This page explains how you can search the iTunes store for Podcasts using _[PodcastSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/PodcastSearch.html)_.
