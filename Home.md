@@ -4,4 +4,5 @@ Welcome to the ItunesSearch wiki. The various ways you can search the iTunes sto
 - [Searching for Audio Books](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Audio-Books)
 - [Searching for Movies](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Movies)
 - [Searching for Music](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Music)
+- [Searching for Music Videos](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Music-Videos)
 - [Searching for Podcasts](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Podcasts)
