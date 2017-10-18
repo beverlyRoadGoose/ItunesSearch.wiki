@@ -17,7 +17,7 @@ new MediaSearch()
     .inAttribute(MediaAttribute.GENRE)
     .execute();
 ```
-You can view a list of all the attributes [here](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/media/enums/MediaAttribute.html) and more details can be found on the [iTunes API documentation](https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/#searching)
+You can view a list of all the attributes [here](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/media/enums/MediaAttribute.html) and more details can be found in the [iTunes API documentation](https://affiliate.itunes.apple.com/resources/documentation/itunes-store-web-service-search-api/#searching)
 
 #### Searching a specific iTunes store
 To specify the store you want to run your search in, set the attribute using _[inCountry](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/MediaSearch.html#inCountry-com.neovisionaries.i18n.CountryCode-)_:
