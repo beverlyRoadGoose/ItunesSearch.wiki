@@ -1,0 +1,1 @@
+This page explains how you can search the iTunes store for Podcasts using _[SoftwareSearch](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/SoftwareSearch.html)_
