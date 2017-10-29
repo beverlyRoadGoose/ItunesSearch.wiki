@@ -14,3 +14,5 @@ Welcome to the ItunesSearch wiki. The various ways you can search the iTunes sto
 - [TV shows](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-TV-Shows)
 
 #### Looking up items
+
+- [Podcasts](https://github.com/EtherealT/ItunesSearch/wiki/Looking-up-Podcasts)
