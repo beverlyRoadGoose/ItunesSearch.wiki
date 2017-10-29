@@ -1,0 +1,1 @@
+This page explains how you can get lists of Podcasts in various categories on the iTunes store using _[PodcastLookup](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/lookup/PodcastLookup.html)_.
