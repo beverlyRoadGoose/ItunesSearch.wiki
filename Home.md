@@ -4,7 +4,7 @@ Welcome to the ItunesSearch wiki. The various ways you can search the iTunes sto
 
 - [All media types](https://github.com/EtherealT/ItunesSearch/wiki/Searching-all-media-types)
 - [Audio Books](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Audio-Books)
-- [eBooks](https://etherealt.github.io/ItunesSearch/docs/com/tobiadeyinka/itunessearch/search/EBookSearch.html)
+- [eBooks](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-eBooks)
 - [Movies](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Movies)
 - [Music](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Music)
 - [Music Videos](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Music-Videos)
