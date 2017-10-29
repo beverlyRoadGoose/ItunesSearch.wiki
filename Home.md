@@ -9,6 +9,7 @@ Welcome to the ItunesSearch wiki. The various ways you can search the iTunes sto
 - [Music](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Music)
 - [Music Videos](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Music-Videos)
 - [Podcasts](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Podcasts)
+- [Short films](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-short-films)
 - [Software](https://github.com/EtherealT/ItunesSearch/wiki/Searching-for-Software)
 
 ### Looking up items
